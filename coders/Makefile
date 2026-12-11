@@ -1,4 +1,16 @@
 # **************************************************************************** #
+#                                                                              #
+#                                                          :::      ::::::::   #
+#   Makefile                                             :+:      :+:    :+:   #
+#                                                      +:+ +:+         +:+     #
+#   By: jgarcia4 <jgarcia4@student.42barcelona.com>  +#+  +:+       +#+        #
+#                                                  +#+#+#+#+#+   +#+           #
+#   Created: 2026/12/11 14:47:11 by jgarcia4            #+#    #+#             #
+#   Updated: 2026/12/11 14:47:13 by jgarcia4           ###   ########.fr       #
+#                                                                              #
+# **************************************************************************** #
+
+# **************************************************************************** #
 #  Makefile del proyecto codexion                                              #
 #  Reglas obligatorias: $(NAME), all, clean, fclean, re                        #
 #  Compilador cc con -Wall -Wextra -Werror -pthread. Sin relink: el binario    #
